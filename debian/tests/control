@@ -1,0 +1,2 @@
+Test-Command: evil-winrm -h
+Restrictions: superficial
