@@ -1,3 +1,14 @@
+evil-winrm (3.4-0kali1) kali-dev; urgency=medium
+
+  [ Sophie Brun ]
+  * Add GitLab's CI configuration file
+  * Configure git-buildpackage for Kali
+
+  [ Daniel Ruiz de Alegría ]
+  * New upstream version 3.4
+
+ -- Daniel Ruiz de Alegría <daniruiz@kali.org>  Thu, 16 Jun 2022 21:41:26 +0200
+
 evil-winrm (3.3-0kali1) kali-dev; urgency=medium
 
   * Initial release
