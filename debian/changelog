@@ -13,6 +13,6 @@ evil-winrm (3.4-0kali1) kali-dev; urgency=medium
 
 evil-winrm (3.3-0kali1) kali-dev; urgency=medium
 
-  * Initial release
+  * Initial release. Closes: #960731
 
  -- Sophie Brun <sophie@offensive-security.com>  Wed, 09 Feb 2022 15:30:08 +0100
