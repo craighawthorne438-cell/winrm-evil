@@ -11,7 +11,7 @@ Build-Depends: debhelper-compat (= 13),
                ruby-stringio,
                ruby-winrm,
                ruby-winrm-fs
-Standards-Version: 4.6.1
+Standards-Version: 4.6.2
 Vcs-Git: https://gitlab.com/kalilinux/packages/evil-winrm.git
 Vcs-Browser: https://gitlab.com/kalilinux/packages/evil-winrm
 Homepage: https://github.com/Hackplayers/evil-winrm
