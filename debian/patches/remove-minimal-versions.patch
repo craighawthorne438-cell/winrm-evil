@@ -10,11 +10,9 @@ versions between ruby2.7 and ruby 3.0...)
  evil-winrm.gemspec | 24 ++++++++++++------------
  1 file changed, 12 insertions(+), 12 deletions(-)
 
-diff --git a/evil-winrm.gemspec b/evil-winrm.gemspec
-index ad32649..9789c4e 100644
 --- a/evil-winrm.gemspec
 +++ b/evil-winrm.gemspec
-@@ -29,18 +29,18 @@ Gem::Specification.new do |s|
+@@ -29,18 +29,18 @@
    end
  
    if s.respond_to? :add_runtime_dependency then
