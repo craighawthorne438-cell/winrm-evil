@@ -1,3 +1,18 @@
+evil-winrm (3.5-0kali1) kali-dev; urgency=medium
+
+  [ Kali Janitor ]
+  * Set upstream metadata fields: Repository-Browse.
+  * Update standards version to 4.6.1, no changes needed.
+  * Add ITP bugs in 3.3-0kali1.
+  * Set upstream metadata fields: Repository.
+  * Update standards version to 4.6.2, no changes needed.
+
+  [ Daniel Ruiz de Alegría ]
+  * New upstream version 3.5
+  * Refresh patches
+
+ -- Daniel Ruiz de Alegría <daniruiz@kali.org>  Sun, 23 Apr 2023 13:01:11 +0200
+
 evil-winrm (3.4-0kali1) kali-dev; urgency=medium
 
   [ Sophie Brun ]
