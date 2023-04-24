@@ -10,6 +10,7 @@ evil-winrm (3.5-0kali1) kali-dev; urgency=medium
   [ Daniel Ruiz de Alegría ]
   * New upstream version 3.5
   * Refresh patches
+  * Remove missing doc file
 
  -- Daniel Ruiz de Alegría <daniruiz@kali.org>  Sun, 23 Apr 2023 13:01:11 +0200
 
