@@ -1,3 +1,9 @@
+evil-winrm (3.6-0kali1) kali-dev; urgency=medium
+
+  * New upstream version 3.6
+
+ -- Sophie Brun <sophie@offensive-security.com>  Mon, 07 Oct 2024 16:19:20 +0200
+
 evil-winrm (3.5-0kali1) kali-dev; urgency=medium
 
   [ Kali Janitor ]
