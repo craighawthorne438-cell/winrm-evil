@@ -1,6 +1,8 @@
 evil-winrm (3.6-0kali1) kali-dev; urgency=medium
 
   * New upstream version 3.6
+  * Refresh patches
+  * Bump Standards-Version to 4.7.0
 
  -- Sophie Brun <sophie@offensive-security.com>  Mon, 07 Oct 2024 16:19:20 +0200
 
