@@ -17,7 +17,6 @@ Vcs-Browser: https://gitlab.com/kalilinux/packages/evil-winrm
 Homepage: https://github.com/Hackplayers/evil-winrm
 Testsuite: autopkgtest-pkg-ruby
 XS-Ruby-Versions: all
-Rules-Requires-Root: no
 
 Package: evil-winrm
 Architecture: all
