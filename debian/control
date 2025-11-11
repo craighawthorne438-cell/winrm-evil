@@ -9,8 +9,8 @@ Build-Depends: debhelper-compat (= 13),
                ruby-fileutils,
                ruby-logger,
                ruby-stringio,
-               ruby-winrm,
-               ruby-winrm-fs
+               ruby-winrm (>= 2.3.9),
+               ruby-winrm-fs,
 Standards-Version: 4.7.0
 Vcs-Git: https://gitlab.com/kalilinux/packages/evil-winrm.git
 Vcs-Browser: https://gitlab.com/kalilinux/packages/evil-winrm
