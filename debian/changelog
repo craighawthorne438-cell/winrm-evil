@@ -1,3 +1,10 @@
+evil-winrm (3.7-0kali2) kali-dev; urgency=medium
+
+  * Drop 'Rules-Requires-Root: no' from d/control
+  * Tighten constraint on ruby-winrm (to fix #9391)
+
+ -- Arnaud Rebillout <arnaudr@kali.org>  Tue, 11 Nov 2025 15:17:56 +0700
+
 evil-winrm (3.7-0kali1) kali-dev; urgency=medium
 
   * New upstream version 3.7
