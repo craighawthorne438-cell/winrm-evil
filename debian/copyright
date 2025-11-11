@@ -1,6 +1,6 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
-Upstream-Name: evil-winrm
 Source: https://github.com/Hackplayers/evil-winrm
+Upstream-Name: evil-winrm
 
 Files: *
 Copyright: Luis Vacas (CyberVaca)
@@ -21,5 +21,8 @@ License: LGPL-3+
  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
  GNU Lesser General Public License for more details.
  .
- On Debian systems the full text of the LGPL-3 can be found in
- /usr/share/common-licenses/LGPL-3
+ You should have received a copy of the GNU Lesser General Public License
+ along with this program. If not, see <https://www.gnu.org/licenses/>.
+Comment:
+ On Debian systems, the complete text of the GNU Lesser General
+ Public License version 3 can be found in "/usr/share/common-licenses/LGPL-3".
