@@ -2,7 +2,8 @@ Source: evil-winrm
 Section: ruby
 Priority: optional
 Maintainer: Kali Developers <devel@kali.org>
-Uploaders: Sophie Brun <sophie@offensive-security.com>
+Uploaders: Sophie Brun <sophie@offensive-security.com>,
+           Daniel Ruiz de Alegría <daniruiz@kali.org>
 Build-Depends: debhelper-compat (= 13),
                gem2deb (>= 1),
                ruby,
