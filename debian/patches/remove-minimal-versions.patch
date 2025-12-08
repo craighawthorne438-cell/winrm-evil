@@ -12,34 +12,26 @@ versions between ruby2.7 and ruby 3.0...)
 
 --- a/evil-winrm.gemspec
 +++ b/evil-winrm.gemspec
-@@ -29,18 +29,18 @@
-   end
+@@ -26,13 +26,13 @@
  
-   if s.respond_to? :add_runtime_dependency then
--    s.add_development_dependency(%q<bundler>.freeze, ["~> 2.0"])
--    s.add_runtime_dependency(%q<fileutils>.freeze, ["~> 1.0"])
--    s.add_runtime_dependency(%q<logger>.freeze, ["~> 1.4", ">= 1.4.3"])
--    s.add_runtime_dependency(%q<stringio>.freeze, ["~> 3.0"])
--    s.add_runtime_dependency(%q<winrm>.freeze, ["~> 2.3", ">= 2.3.7"])
--    s.add_runtime_dependency(%q<winrm-fs>.freeze, ["~> 1.3", ">= 1.3.2"])
-+    s.add_development_dependency(%q<bundler>.freeze)
-+    s.add_runtime_dependency(%q<fileutils>.freeze)
-+    s.add_runtime_dependency(%q<logger>.freeze)
-+    s.add_runtime_dependency(%q<stringio>.freeze)
-+    s.add_runtime_dependency(%q<winrm>.freeze)
-+    s.add_runtime_dependency(%q<winrm-fs>.freeze)
-   else
--    s.add_dependency(%q<bundler>.freeze, ["~> 2.0"])
--    s.add_dependency(%q<fileutils>.freeze, ["~> 1.0"])
--    s.add_dependency(%q<logger>.freeze, ["~> 1.4", ">= 1.4.3"])
--    s.add_dependency(%q<stringio>.freeze, ["~> 3.0"])
--    s.add_dependency(%q<winrm>.freeze, ["~> 2.3", ">= 2.3.7"])
--    s.add_dependency(%q<winrm-fs>.freeze, ["~> 1.3", ">= 1.3.2"])
-+    s.add_dependency(%q<bundler>.freeze)
-+    s.add_dependency(%q<fileutils>.freeze)
-+    s.add_dependency(%q<logger>.freeze)
-+    s.add_dependency(%q<stringio>.freeze)
-+    s.add_dependency(%q<winrm>.freeze)
-+    s.add_dependency(%q<winrm-fs>.freeze)
-   end
+   s.specification_version = 4
+ 
+-  s.add_runtime_dependency(%q<benchmark>.freeze, [">= 0.1.0".freeze])
+-  s.add_development_dependency(%q<bundler>.freeze, ["~> 2.0".freeze])
+-  s.add_runtime_dependency(%q<csv>.freeze, [">= 2.4.8".freeze])
+-  s.add_runtime_dependency(%q<fileutils>.freeze, ["~> 1.0".freeze])
+-  s.add_runtime_dependency(%q<logger>.freeze, ["~> 1.4".freeze, ">= 1.4.3".freeze])
+-  s.add_runtime_dependency(%q<stringio>.freeze, ["~> 3.0".freeze])
+-  s.add_runtime_dependency(%q<syslog>.freeze, [">= 0.3.0".freeze])
+-  s.add_runtime_dependency(%q<winrm>.freeze, ["~> 2.3".freeze, ">= 2.3.7".freeze])
+-  s.add_runtime_dependency(%q<winrm-fs>.freeze, ["~> 1.3".freeze, ">= 1.3.2".freeze])
++  s.add_runtime_dependency(%q<benchmark>.freeze)
++  s.add_development_dependency(%q<bundler>.freeze)
++  s.add_runtime_dependency(%q<csv>.freeze)
++  s.add_runtime_dependency(%q<fileutils>.freeze)
++  s.add_runtime_dependency(%q<logger>.freeze)
++  s.add_runtime_dependency(%q<stringio>.freeze)
++  s.add_runtime_dependency(%q<syslog>.freeze)
++  s.add_runtime_dependency(%q<winrm>.freeze)
++  s.add_runtime_dependency(%q<winrm-fs>.freeze)
  end
