@@ -1,3 +1,12 @@
+evil-winrm (4.1-0kali1) kali-dev; urgency=medium
+
+  * New upstream version 4.1
+  * Refresh patches
+  * Drop Priority
+  * Bump Standards-Version
+
+ -- Daniel Ruiz de Alegría <daniruiz@kali.org>  Mon, 07 Sep 2026 11:13:08 +0200
+
 evil-winrm (3.9-0kali2) kali-dev; urgency=medium
 
   [ Daniel Ruiz de Alegría ]
