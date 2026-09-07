@@ -1,6 +1,5 @@
 Source: evil-winrm
 Section: ruby
-Priority: optional
 Maintainer: Kali Developers <devel@kali.org>
 Uploaders: Sophie Brun <sophie@kali.org>,
            Daniel Ruiz de Alegría <daniruiz@kali.org>
