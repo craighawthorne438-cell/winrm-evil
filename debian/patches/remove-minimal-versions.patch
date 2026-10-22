@@ -12,7 +12,7 @@ versions between ruby2.7 and ruby 3.0...)
 
 --- a/evil-winrm.gemspec
 +++ b/evil-winrm.gemspec
-@@ -25,16 +25,14 @@
+@@ -25,16 +25,15 @@
    spec.bindir = "bin"
    spec.executables = ["evil-winrm"]
  
@@ -30,6 +30,7 @@ versions between ruby2.7 and ruby 3.0...)
 +  spec.add_dependency 'csv'
 +  spec.add_dependency 'fileutils'
 +  spec.add_dependency 'logger'
++  spec.add_dependency 'readline-ext'
 +  spec.add_dependency 'stringio'
 +  spec.add_dependency 'syslog'
 +  spec.add_dependency 'winrm'
