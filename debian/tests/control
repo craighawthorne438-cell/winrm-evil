@@ -1,2 +1,6 @@
-Test-Command: evil-winrm -h
-Restrictions: superficial
+Tests: cli
+Depends: @
+
+Tests: connection
+Depends: @, python3
+Restrictions: allow-stderr
