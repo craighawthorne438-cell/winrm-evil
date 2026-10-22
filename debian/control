@@ -8,7 +8,7 @@ Build-Depends: debhelper-compat (= 13),
                ruby,
                ruby-fileutils,
                ruby-logger,
-               ruby-readline-ext,
+               ruby-readline-ext (>= 0.2.0),
                ruby-stringio,
                ruby-winrm (>= 2.3.9),
                ruby-winrm-fs,
@@ -22,7 +22,8 @@ Package: evil-winrm
 Architecture: all
 Depends: ${misc:Depends},
          ${ruby:Depends},
-         ${shlibs:Depends}
+         ${shlibs:Depends},
+         ruby-readline-ext (>= 0.2.0),
 Description: ultimate WinRM shell for hacking/pentesting
  This package contains the ultimate WinRM shell for hacking/pentesting.
  .
