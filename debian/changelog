@@ -1,3 +1,9 @@
+evil-winrm (4.1-0kali3) kali-dev; urgency=medium
+
+  * Add real tests
+
+ -- Daniel Ruiz de Alegría <daniruiz@kali.org>  Thu, 22 Oct 2026 18:58:07 +0200
+
 evil-winrm (4.1-0kali2) kali-dev; urgency=medium
 
   * Add dependency ruby-readline-ext
