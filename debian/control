@@ -17,11 +17,9 @@ Vcs-Git: https://gitlab.com/kalilinux/packages/evil-winrm.git
 Vcs-Browser: https://gitlab.com/kalilinux/packages/evil-winrm
 Homepage: https://github.com/Hackplayers/evil-winrm
 Testsuite: autopkgtest-pkg-ruby
-XS-Ruby-Versions: all
 
 Package: evil-winrm
 Architecture: all
-XB-Ruby-Versions: ${ruby:Versions}
 Depends: ${misc:Depends},
          ${ruby:Depends},
          ${shlibs:Depends}
